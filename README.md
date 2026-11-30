@@ -10,10 +10,6 @@ Aplicación web desarrollada con **React**, **Firebase** y **Bootstrap**, desple
 **Docente:** Mauricio Saavedra
 
 
-## Enlaces
-- **Repositorio:** <https://github.com/tu-usuario/tu-repo>
-- **Sitio publicado:** <https://tu-sitio.netlify.app>
-
 ## Descripción
 La aplicación incluye:
 - **Ejercicio 1:** tienda de productos con carrito. Un componente padre (de clase) maneja el estado y los hijos le comunican eventos mediante props y callbacks.
